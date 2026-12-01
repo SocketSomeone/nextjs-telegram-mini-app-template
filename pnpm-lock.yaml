@@ -15,8 +15,8 @@ importers:
         specifier: 3.0.23
         version: 3.0.23(@types/react@19.3.3)(react@19.3.1)(typescript@7.0.2)
       '@tonconnect/ui-react':
-        specifier: ^5.0.4
-        version: 5.0.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^6.0.0
+        version: 6.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -30,8 +30,8 @@ importers:
         specifier: ^16.4.6
         version: 16.4.6(@babel/core@7.29.7(supports-color@7.2.0))(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.108.2)
       next-intl:
-        specifier: ^4.16.1
-        version: 4.16.1(@swc/helpers@0.5.23)(@types/react@19.3.3)(next@16.4.6(@babel/core@7.29.7(supports-color@7.2.0))(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.108.2))(react@19.3.1)
+        specifier: ^4.16.2
+        version: 4.16.2(@swc/helpers@0.5.23)(@types/react@19.3.3)(next@16.4.6(@babel/core@7.29.7(supports-color@7.2.0))(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.108.2))(react@19.3.1)
       normalize.css:
         specifier: ^8.0.1
         version: 8.0.1
@@ -1460,17 +1460,17 @@ packages:
   '@tonconnect/protocol@3.0.0':
     resolution: {integrity: sha512-YqwllY12+rXsAZgKD5mlRBb6wXEbe9jKXMCFOV387yCKQDMnwXK1fbgKWrroPp9fPDtQHXhilZQNnuAKS/iR/w==}
 
-  '@tonconnect/sdk@5.0.2':
-    resolution: {integrity: sha512-lBK6QIx5uEX6MfGxPbyR5UZISQ81AE7OnKZn0fgs2hglHB6sF2KK6o4QS6eYRZvQdIuLnrLxVmuZ1RybDW4k3g==}
+  '@tonconnect/sdk@5.1.0':
+    resolution: {integrity: sha512-uRbeHuh/qTszwpkCEf6D+PnEh28e54F76jwSv+U1Zj4X8Up1vJl7IVhNGfq7LfXV27WLY725/5e/3yjJcR5j+Q==}
 
-  '@tonconnect/ui-react@5.0.4':
-    resolution: {integrity: sha512-KyHwYb3ti5e9xUDtUHd9bo2u97R70j5YlDz8fNsFJu20bxhNOeZFjJXUKLHRndiThuXQtF0ZoLa3HM3FE1fnsQ==}
+  '@tonconnect/ui-react@6.0.0':
+    resolution: {integrity: sha512-u8HKOzZLCkv/y265kblDn0OYYQ10cGq+dc8cBPqWOB6lkgarJ3YrZJ5kqejVXukAaw+Aw0MpM5QOdVdm6p0Nqg==}
     peerDependencies:
       react: '>=17.0.0'
       react-dom: '>=17.0.0'
 
-  '@tonconnect/ui@5.0.4':
-    resolution: {integrity: sha512-jzhAY2JrWrgqpVeiDHckTWICY4PecyawQ9ppMNxaDxDX10cDIHM4j0nAl5OaOhtaop/rY5ThhaZEvOAdhSfPEw==}
+  '@tonconnect/ui@6.0.0':
+    resolution: {integrity: sha512-uOQh0WC+DkFBXWE7F5tJewf8Xk9KTwrSuufgjrL3nqntBf+UCVhLLk+Opa41HDatwVYcSQQ2OBQX512shthdXw==}
 
   '@twa-dev/types@7.0.0':
     resolution: {integrity: sha512-LBnMklxORuXd/ypv9gFKcQVNJkCktkeuU+2V6B5Ww7dcxDCoYBAKkNnIwEQ3cShq+cxTi96jC/CqWhgDMQ7AXQ==}
@@ -2757,8 +2757,8 @@ packages:
   next-intl-swc-plugin-extractor@4.15.1:
     resolution: {integrity: sha512-n+CrfyQ3obIpZoaHtlHvtTLg6EuFcmSC3c71Yv0Kh4/5zenBJ8WeYP/xAnsiwQjZcaK9zie0SHwWeIG+5OJaBw==}
 
-  next-intl@4.16.1:
-    resolution: {integrity: sha512-InssaLOP9buvpXkCwaAVPFpYfCMXhzqitWUZTTZYSG3nePPZhImJ19QuBiGwzZUEjaholuEXZmk1EVl4On5rRQ==}
+  next-intl@4.16.2:
+    resolution: {integrity: sha512-UEvQdkU9TV/hIbJy9DPnZ66g7nhyQhRtO3om99KuB66e0X1i3ijEwLo2w1eR4bLmQLL29Coa28ZSJbpN+NlHZA==}
     peerDependencies:
       '@types/react': ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
       next: ^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0
@@ -4738,7 +4738,7 @@ snapshots:
       tweetnacl: 1.0.3
       tweetnacl-util: 0.15.1
 
-  '@tonconnect/sdk@5.0.2':
+  '@tonconnect/sdk@5.1.0':
     dependencies:
       '@tonconnect/isomorphic-eventsource': 0.0.2
       '@tonconnect/isomorphic-fetch': 0.0.3
@@ -4746,17 +4746,17 @@ snapshots:
     transitivePeerDependencies:
       - encoding
 
-  '@tonconnect/ui-react@5.0.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@tonconnect/ui-react@6.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@tonconnect/ui': 5.0.4
+      '@tonconnect/ui': 6.0.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
       - encoding
 
-  '@tonconnect/ui@5.0.4':
+  '@tonconnect/ui@6.0.0':
     dependencies:
-      '@tonconnect/sdk': 5.0.2
+      '@tonconnect/sdk': 5.1.0
       classnames: 2.5.1
       csstype: 3.2.3
       deepmerge: 4.3.1
@@ -6068,7 +6068,7 @@ snapshots:
 
   next-intl-swc-plugin-extractor@4.15.1: {}
 
-  next-intl@4.16.1(@swc/helpers@0.5.23)(@types/react@19.3.3)(next@16.4.6(@babel/core@7.29.7(supports-color@7.2.0))(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.108.2))(react@19.3.1):
+  next-intl@4.16.2(@swc/helpers@0.5.23)(@types/react@19.3.3)(next@16.4.6(@babel/core@7.29.7(supports-color@7.2.0))(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.108.2))(react@19.3.1):
     dependencies:
       '@eloqnt/config': 0.1.2
       '@eloqnt/extractor': 0.1.0(@swc/helpers@0.5.23)

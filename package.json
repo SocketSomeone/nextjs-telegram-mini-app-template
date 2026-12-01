@@ -30,8 +30,8 @@
     "tailwind-merge": "^3.7.1"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-angular": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-angular": "^21.3.0",
     "@next/eslint-plugin-next": "^16.4.6",
     "@release-it/conventional-changelog": "^12.0.2",
     "@tailwindcss/postcss": "^4.3.5",
@@ -41,7 +41,7 @@
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.1.1",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.2",
+    "lint-staged": "^17.6.3",
     "oxlint": "1.95.0",
     "postcss": "^8",
     "release-it": "^21.1.3",

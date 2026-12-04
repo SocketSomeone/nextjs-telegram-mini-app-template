@@ -15,8 +15,8 @@ importers:
         specifier: 3.0.23
         version: 3.0.23(@types/react@19.3.3)(react@19.3.1)(typescript@7.0.2)
       '@tonconnect/ui-react':
-        specifier: ^6.0.0
-        version: 6.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^6.1.0
+        version: 6.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -1463,14 +1463,14 @@ packages:
   '@tonconnect/sdk@5.1.0':
     resolution: {integrity: sha512-uRbeHuh/qTszwpkCEf6D+PnEh28e54F76jwSv+U1Zj4X8Up1vJl7IVhNGfq7LfXV27WLY725/5e/3yjJcR5j+Q==}
 
-  '@tonconnect/ui-react@6.0.0':
-    resolution: {integrity: sha512-u8HKOzZLCkv/y265kblDn0OYYQ10cGq+dc8cBPqWOB6lkgarJ3YrZJ5kqejVXukAaw+Aw0MpM5QOdVdm6p0Nqg==}
+  '@tonconnect/ui-react@6.1.0':
+    resolution: {integrity: sha512-MnBeloIChmU520NPDCYef3SKulJTtClVcDqP4wtqGLZ/Y6AaqFBOxFkxhzlQt+7uBQfg+UwzgstCYgIWJM/PUw==}
     peerDependencies:
       react: '>=17.0.0'
       react-dom: '>=17.0.0'
 
-  '@tonconnect/ui@6.0.0':
-    resolution: {integrity: sha512-uOQh0WC+DkFBXWE7F5tJewf8Xk9KTwrSuufgjrL3nqntBf+UCVhLLk+Opa41HDatwVYcSQQ2OBQX512shthdXw==}
+  '@tonconnect/ui@6.1.0':
+    resolution: {integrity: sha512-/yvR/lxQxx0R2VjGczP36ljJJZVAOTL1ZeIrsS3bnBrf0EJxaFmPF+k8piK+nACD4xUPMZ8Q8BFEoDTr+VXwbg==}
 
   '@twa-dev/types@7.0.0':
     resolution: {integrity: sha512-LBnMklxORuXd/ypv9gFKcQVNJkCktkeuU+2V6B5Ww7dcxDCoYBAKkNnIwEQ3cShq+cxTi96jC/CqWhgDMQ7AXQ==}
@@ -4750,15 +4750,15 @@ snapshots:
     transitivePeerDependencies:
       - encoding
 
-  '@tonconnect/ui-react@6.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@tonconnect/ui-react@6.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@tonconnect/ui': 6.0.0
+      '@tonconnect/ui': 6.1.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
       - encoding
 
-  '@tonconnect/ui@6.0.0':
+  '@tonconnect/ui@6.1.0':
     dependencies:
       '@tonconnect/sdk': 5.1.0
       classnames: 2.5.1

@@ -22,11 +22,11 @@
     "consola": "^3.4.2",
     "eruda": "^3.4.3",
     "next": "^16.5.1",
-    "next-intl": "^4.16.4",
+    "next-intl": "^4.17.2",
     "normalize.css": "^8.0.1",
     "react": "^19",
     "react-dom": "^19",
-    "sass": "^1.108.2",
+    "sass": "^1.109.0",
     "tailwind-merge": "^3.7.3"
   },
   "devDependencies": {

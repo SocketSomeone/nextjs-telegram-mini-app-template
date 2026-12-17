@@ -42,7 +42,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
-    "oxlint": "1.97.0",
+    "oxlint": "1.98.0",
     "postcss": "^8",
     "release-it": "^21.2.0",
     "tailwindcss": "^4.3.5",
